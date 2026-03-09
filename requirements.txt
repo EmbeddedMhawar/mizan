@@ -1,0 +1,2 @@
+hedera-sdk-py==2.35.0
+python-dotenv==1.0.1
